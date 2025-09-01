@@ -1,50 +1,103 @@
-# Welcome to your Expo app 👋
+# 🚀 Expo Starter Template
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este repositório serve como **template base** para todos os futuros projetos com [Expo](https://expo.dev/).  
+A ideia é evitar ter que configurar um projeto do zero sempre que iniciar algo novo, trazendo já um setup inicial padronizado e pronto para escalar.
 
-## Get started
+---
 
-1. Install dependencies
+## 📋 Recursos do Template
+- Estrutura inicial pronta para projetos Expo.
+- Configuração limpa e organizada.
+- Suporte a TypeScript (opcional, se configurado).
+- Dependências básicas já instaladas.
+- Fácil de clonar e começar novos apps.
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## ⚙️ Pré-requisitos
+Antes de começar, garanta que tem instalado no seu ambiente:
+- [Node.js](https://nodejs.org/) (versão recomendada: LTS)
+- [Expo CLI](https://docs.expo.dev/get-started/installation/) ou use `npx expo`
+- [Git](https://git-scm.com/)
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🚀 Como Usar
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+### 1. Clonar este repositório
 ```bash
-npm run reset-project
+git clone https://github.com/seu-usuario/expo-starter-template.git
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Entrar na pasta
+```bash
+cd expo-starter-template
+```
 
-## Learn more
+### 3. Instalar dependências
+```bash
+npm install
+# ou
+yarn install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. Rodar o projeto
+```bash
+npx expo start
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 🆕 Criando um novo projeto a partir do template
 
-Join our community of developers creating universal apps.
+Quando quiser iniciar um novo projeto com Expo baseado neste template:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+# Clone o repositório para uma nova pasta
+git clone https://github.com/joao-tambue/expo-starter-template.git nome-do-projeto
+
+# Entre na pasta
+cd nome-do-projeto
+
+# Remova o histórico do git
+rm -rf .git
+
+# Inicie um novo repositório
+git init
+git add .
+git commit -m "Início do novo projeto baseado no template Expo"
+```
+
+---
+
+## 📂 Estrutura do Projeto
+
+```
+expo-starter-template/
+│-- assets/         # Imagens e ícones
+│-- app/            # Telas e navegação (caso use Expo Router)
+│-- node_modules/   # Dependências (não versionado)
+│-- .gitignore      # Arquivos a serem ignorados pelo Git
+│-- app.json        # Configuração do Expo
+│-- package.json    # Dependências e scripts
+│-- tsconfig.json   # Configuração do TypeScript (se ativo)
+│-- README.md       # Este arquivo
+```
+
+---
+
+## 🛠️ Customização
+- Adicione libs que usa com frequência (ex: React Navigation, Axios, Zustand, Tailwind, etc.).
+- Configure temas globais (dark/light mode).
+- Crie hooks e helpers base que sempre reutiliza.
+- Ajuste a estrutura de pastas para se adequar ao seu workflow.
+
+---
+
+## 📜 Licença
+Este projeto está sob a licença MIT.  
+Sinta-se livre para usar e modificar como quiser.
+
+---
+
+Feito com 💙 usando [Expo](https://expo.dev/).
