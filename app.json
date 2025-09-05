@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "sistema-de-votacao",
-    "slug": "CAF Votation",
+    "name": "reanimated",
+    "slug": "reanimated-template",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
