@@ -5,13 +5,13 @@ type Props = {
   source: ImageSourcePropType;
   style?: object;
   label?: string;
+  onLongPress?: () => void;
 };
 
-export default function AnimatedAvatar({ source, style, label }: Props) {
+export default function AnimatedAvatar({ source, style, label, onLongPress }: Props) {
   const scale = useRef(new Animated.Value(1)).current;
   const [showLabel, setShowLabel] = useState(false);
 
-  // Animação de pulsar
   useEffect(() => {
     Animated.loop(
       Animated.sequence([
@@ -29,19 +29,22 @@ export default function AnimatedAvatar({ source, style, label }: Props) {
     ).start();
   }, []);
 
-  // Quando toca, cresce + tooltip
   const handlePress = () => {
     setShowLabel(true);
     Animated.sequence([
       Animated.spring(scale, { toValue: 1.3, useNativeDriver: true }),
       Animated.spring(scale, { toValue: 1.1, useNativeDriver: true }),
     ]).start(() => {
-      setTimeout(() => setShowLabel(false), 1500); // esconde tooltip dps de 1.5s
+      setTimeout(() => setShowLabel(false), 1500);
     });
   };
 
   return (
-    <TouchableWithoutFeedback onPress={handlePress}>
+    <TouchableWithoutFeedback 
+      onPress={handlePress}
+      onLongPress={onLongPress}
+      delayLongPress={1000}
+    >
       <Animated.View style={[{ transform: [{ scale }] }, style]}>
         <View>
           <Animated.Image source={source} />

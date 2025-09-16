@@ -8,9 +8,11 @@ export default function RootLayout() {
         backgroundColor: '#ffffff',
         },
         headerShadowVisible: false,
+        headerShown: false,
       }}
     >
       <Stack.Screen options={{ headerShown: false }} name="index" />
+      <Stack.Screen name="Chat" options={ { headerShown: false } } />
     </Stack>
   );
 }
